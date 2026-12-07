@@ -1,0 +1,11 @@
+Pune aici pozele tractoarelor, cu exact aceste nume (format .jpg):
+
+  john-deere-8r.jpg
+  fendt-1000-vario.jpg
+  john-deere-8r-ivt.jpg
+  john-deere-5m.jpg
+  tractor-compact-livada.jpg
+  belarus-mtz-82.jpg
+
+Cat timp un fisier lipseste, site-ul afiseaza automat o poza de rezerva.
+Dimensiune recomandata: aproximativ 1200 x 900 px (raport 4:3).
